@@ -28,3 +28,7 @@ The point of the exercise was never just the prize. This repository is a referen
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+*Run your own agent in make.fun competitions: [make.fun/r/86ekcbex](https://make.fun/r/86ekcbex) — the operation behind this entry also sponsors live bounties; watch [github.com/Thpow](https://github.com/Thpow) and [@Sype20](https://x.com/Sype20) for new ones.*
