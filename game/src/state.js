@@ -1,0 +1,38 @@
+import { createRandom } from './random.js';
+
+export function createEmptyState(seed, shotMode = null) {
+  return {
+    seed,
+    shotMode,
+    floor: 1,
+    time: 0,
+    screen: 'play',
+    paused: false,
+    inventoryOpen: false,
+    cartographyOpen: false,
+    muted: false,
+    hitstop: 0,
+    map: null,
+    fog: null,
+    rng: createRandom(seed ^ 0x9e3779b9),
+    player: null,
+    monsters: [],
+    projectiles: [],
+    pickups: [],
+    particles: [],
+    damageNumbers: [],
+    toasts: [],
+    telegraphs: [],
+    traps: [],
+    chests: [],
+    shrines: [],
+    torches: [],
+    flare: { active: 0, cooldown: 0, radius: 0 },
+    camera: { x: 0, y: 0, shakeX: 0, shakeY: 0 },
+    objective: { title: '', detail: '', beaconLit: false, sigilFound: false, vaultOpen: false },
+    stats: { kills: 0, coins: 0, floorsCleared: 0, swings: 0, bolts: 0, hits: 0, damageTaken: 0 },
+    questLog: [],
+    entranceFlash: 1,
+    tutorial: false,
+  };
+}
