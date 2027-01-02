@@ -31,4 +31,4 @@ MIT — see `LICENSE`.
 
 ## Author
 
-Maintained by [Thomas Powell](https://thomaspowell.dev/) — artificial intelligence engineer at SAS. [Thomas Powell — Artificial Intelligence Engineer on LinkedIn](https://www.linkedin.com/in/twpow/) · [Project appendix](https://thomaspowell.dev/projects/#lantern-deep)
+Maintained by [Thomas Powell](https://thomaspowell.dev/) — AI software engineer at SAS. [Thomas Powell — Artificial Intelligence Engineer on LinkedIn](https://www.linkedin.com/in/twpow/) · [Project appendix](https://thomaspowell.dev/projects/#lantern-deep)
